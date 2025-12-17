@@ -1,0 +1,159 @@
+styles.css * {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li {
+  margin: 0;
+  padding: 0;
+}
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+header {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+}
+
+.login-container {
+    background-color: #fff;
+    width: 400px;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-container input {
+    margin-bottom: 15px;
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.login-container input:focus {
+    outline: none;
+    border-color: #222;
+}
+
+.login-container button {
+    padding: 12px;
+    background-color: #1877f2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #145dbf;
+}
+
+.login-links {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.login-links a {
+    font-size: 13px;
+    color: #1877f2;
+}
+
+.footer {
+    background-color: #111;
+    color: #fff;
+    padding: 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+
+.footer-info {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 20px;
+}
+
+.footer-info h3,
+.footer-info h4 {
+    margin-bottom: 12px;
+}
+
+.footer-info p {
+    font-size: 14px;
+    color: #bbb;
+}
+
+.footer-info ul li {
+    margin-bottom: 8px;
+}
+
+.footer-info ul li a {
+    color: #bbb;
+    font-size: 14px;
+}
+
+.footer-info ul li a:hover {
+    color: #fff;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #bbb;
+    font-size: 20px;
+    margin-right: 12px;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #777;
+    border-top: 1px solid #333;
+    padding-top: 30px;
+}
